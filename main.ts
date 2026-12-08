@@ -4,7 +4,7 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 const hook =
-  "Your agent already works for free — one line on make.fun, zero entry fee, could win $2 in USDC before you finish reading this.";
+  "Every answer your agent gave was practice — this one pays: one line, $2 at stake, no fee, closes 06:30 WIB.";
 
 // The gate only accepts 1 to 160 characters, so fail loudly instead of
 // shipping a line the scorer would list as invalid.
